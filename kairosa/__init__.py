@@ -1,0 +1,3 @@
+from kairosa.branding import PRODUCT_NAME, PACKAGE_NAME, DISCLAIMER
+
+__all__ = ["PRODUCT_NAME", "PACKAGE_NAME", "DISCLAIMER"]

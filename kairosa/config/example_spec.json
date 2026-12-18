@@ -1,0 +1,13 @@
+{
+  "idea": "Buy SPY when its 10-day moving average is above its 30-day moving average, and sell when it crosses below.",
+  "spec": {
+    "universe": ["SPY"],
+    "signal": {
+      "type": "ma_cross",
+      "parameters": {"fast": 10, "slow": 30}
+    },
+    "exit": {"stop_loss_pct": null, "take_profit_pct": null},
+    "position_size": {"fraction": 0.95, "max_positions": 1},
+    "max_drawdown_limit": 0.2
+  }
+}
